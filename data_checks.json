@@ -1,0 +1,42 @@
+{
+ "sha256": "8e03c1a5e72dc860cb106b3c57448e06021121bf2faeff5755a2828dfb0c5919",
+ "rows": 3700,
+ "cols": 25,
+ "students": 1934,
+ "students_multirow": 1087,
+ "rows_per_student_range": [
+  1,
+  7
+ ],
+ "inconsistent_within_student_enrollment_type": 0.6191352345906164,
+ "inconsistent_within_student_course_level": 0.8417663293468262,
+ "inconsistent_within_student_device_type": 0.6209751609935602,
+ "inconsistent_within_student_device_os_version": 0.7764489420423183,
+ "label_constant_within_multirow_students": 0.41122355105795766,
+ "late_flag_rows": 562,
+ "time_to_deadline_min": 0.002464361,
+ "rows_late_flag_with_nonnegative_gap": 562,
+ "mobile_windows": 593,
+ "desktop_ios": 658,
+ "max_abs_corr": 0.4146384097462671,
+ "mean_abs_corr": 0.015944233247290114,
+ "corr_total_attempt_count_vs_rows_per_student": -0.012366718471921433,
+ "negative_values": {
+  "avg_time_per_question_sec": 6,
+  "session_duration_min": 6,
+  "keystroke_variability_index": 23
+ },
+ "score_above_100": 89,
+ "rows_with_out_of_range": 123,
+ "share_out_of_range": 0.033243243243243244,
+ "n_nonbinary_numeric": 19,
+ "rows_with_iqr_outlier": 576,
+ "share_iqr_outlier": 0.15567567567567567,
+ "class_counts": [
+  1347,
+  2353
+ ],
+ "missing_cells": 0,
+ "duplicate_rows": 0,
+ "score_std_constant_within_student_share": 0.0
+}
